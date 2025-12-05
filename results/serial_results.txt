@@ -1,0 +1,4 @@
+Serial Merge Sort
+Array size: 10000000
+Array successfully sorted!
+Execution time: 1.112745 seconds

@@ -1,0 +1,5 @@
+CUDA Parallel Merge Sort
+Array size: 4194304
+Threads per block: 128
+Array successfully sorted!
+Execution time: 0.027002 seconds

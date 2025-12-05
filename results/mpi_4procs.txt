@@ -1,0 +1,5 @@
+MPI Parallel Merge Sort
+Array size: 10000000
+Number of processes: 4
+Array successfully sorted!
+Execution time: 0.473050 seconds

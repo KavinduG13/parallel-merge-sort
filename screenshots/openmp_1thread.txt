@@ -1,0 +1,5 @@
+OpenMP Parallel Merge Sort
+Array size: 5000000
+Number of threads: 1
+Array successfully sorted!
+Execution time: 0.564262 seconds
